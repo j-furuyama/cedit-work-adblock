@@ -462,6 +462,8 @@ hitorikoubou.com,erotaredogaonly.xyz,hirotron.com,jyankuotakarakanteidan.blogspo
 @@||adm.shinobi.jp/abd.js$domain=momoiroadult.com|travel-bookmark.net|presscarry.com|monte-carlo-lab.pages.dev|masa-web.jp|marvelousact.hatenablog.jp|lyrics-jpop.net|jyankuotakarakanteidan.blogspot.com|hirotron.com|erotaredogaonly.xyz|hitorikoubou.com
 !#endif
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249854
+||tabooyna.com/assets/js/tabu-client-guard.js
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249882
 boxcard.jp#%#//scriptlet('prevent-setTimeout', 'bx-probe')
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb)
@@ -515,6 +517,7 @@ tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.to
 tonuriaz.info,wakuraw.com,klmanga.cloud,trogiupnhanh.com,mangaruu.com,rawfree.top,soraraw.*#%#//scriptlet('set-constant', 'navigator.brave', 'undefined')
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb)
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=soraraw.net|soraraw.site|rawfree.top|mangaruu.com|trogiupnhanh.com|wakuraw.com|klmanga.cloud|tonuriaz.info
+@@||pagead2.googlesyndication.com/pagead/osd.js$domain=soraraw.net|soraraw.site|rawfree.top|mangaruu.com|trogiupnhanh.com|wakuraw.com|klmanga.cloud|tonuriaz.info
 @@||securepubads.g.doubleclick.net/tag/js/gpt.js$domain=soraraw.net|soraraw.site|rawfree.top|mangaruu.com|trogiupnhanh.com|wakuraw.com|klmanga.cloud|tonuriaz.info
 @@||connect.facebook.net/en_US/fbevents.js$domain=soraraw.net|soraraw.site|rawfree.top|mangaruu.com|trogiupnhanh.com|wakuraw.com|klmanga.cloud|tonuriaz.info
 @@||googleadservices.com/pagead/conversion.js$domain=soraraw.net|soraraw.site|rawfree.top|mangaruu.com|trogiupnhanh.com|wakuraw.com|klmanga.cloud|tonuriaz.info
@@ -1410,6 +1413,8 @@ kyukyoku-matome.com##.widget_pc_ad
 !-------JS----------
 !-------------------
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249763
+mivatter.com#%#//scriptlet('json-prune', 'ads', 'ads.[].imageUrl')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/223378
 daily.co.jp#%#//scriptlet('trusted-replace-argument', 'Document.prototype.getElementById', '0', 'dspc-bottomRecommend', 'dspc-inread')
 !+ PLATFORM(windows, mac, android, cli, ios, ext_safari)
@@ -2341,6 +2346,13 @@ gundamlog.com###more > iframe[src^="https://richlink.blogsys.jp"]
 !
 ! NOTE: Specific rules
 !
+tabooyna.com##.play-top-ad
+tabooyna.com###turn-summary-ad-footer
+||5ch.io/test/read.cgi/_tadaima/
+world-tt.com##[aria-label="Advertisement"]
+world-tt.com##div[class$="_ad"]
+world-tt.com##div[class$="Slot"]:not(#okoku-article-ad-pc-host)
+bcnretail.com##.textBanner
 goxfile.net##.ad-preview-overlay
 ||goxfile.net/pc-runtime/*/insight/bnctag.js
 gamemakers.jp##a.banner[href^="https://hr.geeq.co.jp/"]
@@ -2476,7 +2488,7 @@ socialxup.com#%#//scriptlet('remove-node-text', 'script', '/location\..+xdepot.*
 socialxup.com#%#//scriptlet('prevent-window-open', '_blank')
 socialxup.com##p:has(a[href*="xdepot.link"])
 socialxup.com##[data-track] a
-socialxup.com##div[role="complementary"] > div > div > div:not(:has(> a))
+socialxup.com##div[role="complementary"] > div > div > div:not(:has(> a[data-track-context]))
 socialxup.com##a:has([data-track])
 socialxup.com##div[role="complementary"] > div > div > div:not([class="flex items-center gap-2.5 rounded-lg p-2 hover:bg-gray-50 transition-colors"])
 socialxup.com##a[data-track="popular_growth_click"]
@@ -13027,6 +13039,8 @@ adguard.info,adguard.com,adguard.app#$#.hello_from_adguard_advanced_protection_i
 !
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249859
+@@||cdn.adwell.app/thank-images/$domain=world-tt.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/247876
 @@||i.daily.jp/Koukoku/Images/2026_tigers_slogan400x222.webp
 @@||i.daily.jp/Koukoku/Images/vsc_logo900x136.png
